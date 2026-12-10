@@ -181,6 +181,22 @@ export const PROJECTS: Project[] = [
     stack: ["HTML", "JavaScript"],
   },
   {
+    slug: "fairway",
+    title: "Fairway",
+    line: "A calm 3D golf game for the browser. Each shot is one gesture: drag back, then push up through the line.",
+    url: "https://gbrodie6.github.io/Fairway/",
+    host: "gbrodie6.github.io/Fairway",
+    shot: "/work/fairway.webp",
+    year: "2026",
+    facts: [
+      "Five original courses and six times of day.",
+      "Quick rounds from 3 to 18 holes, a six chapter campaign with bosses, a driving range and a daily challenge.",
+      "You can make your own hole, test it and share it.",
+      "Accounts, cloud save and leaderboards, with a username and password and no email.",
+    ],
+    stack: ["three.js", "Vite", "Supabase"],
+  },
+  {
     slug: "wikidash",
     title: "WikiDash",
     line: "A multiplayer race through real Wikipedia pages, from a start article to a target.",

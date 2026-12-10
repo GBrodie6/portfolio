@@ -27,6 +27,7 @@ const sites = [
   { name: "wikidash", url: "https://wikidash5.higgsfield.app" },
   { name: "selldeck", url: "https://selldeck.vercel.app" },
   { name: "uphill", url: "https://uphill-golf.higgsfield.app" },
+  { name: "fairway", url: "https://gbrodie6.github.io/Fairway/" },
   { name: "brinefall", url: "https://brinefall.higgsfield.app" },
   { name: "clubtunr", url: "https://clubtunr.higgsfield.app" },
   { name: "physics", url: "https://physics-playground.higgsfield.app" },
