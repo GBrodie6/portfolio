@@ -19,7 +19,7 @@ Sources:
 | Griffin Brodie | Content brief | sourced |
 | Madison, CT | Content brief | sourced |
 | Class of 2027 | Content brief | sourced |
-| Applying to study civil engineering | Content brief, Brief | sourced |
+| Admitted Early Decision to Northeastern University (Boston), will study civil engineering with business, starting fall 2027 (replaces "applying to study civil engineering", Dec 2026) | Griffin | sourced |
 | Applying to study civil engineering, paired with business where the school offers it; wants to go into construction management (replaces "entrepreneurship minor", Dec 2026) | Griffin | sourced |
 | Wants to combine engineering and entrepreneurship, with a focus on leadership and hands-on project management | Content brief | sourced |
 | Senior year: AP Calculus BC, AP Physics C (Mechanics and E&M) | Content brief | sourced |

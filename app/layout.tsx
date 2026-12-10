@@ -24,7 +24,7 @@ const text = Public_Sans({
 const SITE = "https://griffinbrodie.site";
 const TITLE = "Griffin Brodie | Civil Engineering Portfolio";
 const DESCRIPTION =
-  "Griffin Brodie, Madison, CT, class of 2027. Civil engineering applicant, robotics team captain, and founder of GolfTradr LLC.";
+  "Griffin Brodie, Madison, CT, class of 2027. Incoming Northeastern University civil engineering student, robotics team captain, and founder of GolfTradr LLC.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),

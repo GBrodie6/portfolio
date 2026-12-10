@@ -36,7 +36,7 @@ export const OTHER_ENGINEERING = [
 ];
 
 export const HERO = {
-  line: "Madison, CT, class of 2027, applying to study civil engineering.",
+  line: "Madison, CT, class of 2027. Headed to Northeastern University in Boston for civil engineering.",
 };
 
 export const NAV = [
@@ -313,7 +313,7 @@ export const TIMELINE = [
 ] as { when?: string; text: string }[];
 
 export const ABOUT = [
-  "I'm applying to study civil engineering, paired with business where the school offers it. After college I want to go into construction management and combine engineering with entrepreneurship, with a focus on leadership and hands-on project management.",
+  "I'll study civil engineering with business at Northeastern University in Boston, starting fall 2027. After college I want to go into construction management and combine engineering with entrepreneurship, with a focus on leadership and hands-on project management.",
   "I also play golf for Daniel Hand. We won the 2026 CT state championship, and I finished fourth individually with a 73. In July 2026 I shot 69 at the DeNicolo Memorial Junior Open and finished runner-up.",
 ];
 

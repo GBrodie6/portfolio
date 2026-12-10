@@ -1,9 +1,9 @@
 # Brand: Balanced Cantilever
 
-Portfolio of Griffin Brodie, Madison, CT, class of 2027, applying to study
-civil engineering. The link goes on the Common App, so the first readers are
-admissions readers; after that, people who might hire him or commission a
-website. Golf is a supporting detail, never the frame.
+Portfolio of Griffin Brodie, Madison, CT, class of 2027, headed to
+Northeastern University for civil engineering. The link went on the Common App;
+readers now are co-op employers, people who might hire him, and people who might
+commission a website. Golf is a supporting detail, never the frame.
 
 ## Palette
 

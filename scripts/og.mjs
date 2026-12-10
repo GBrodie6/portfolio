@@ -19,7 +19,7 @@ const html = `<!doctype html>
 <body>
   <h1>Griffin<br>Brodie</h1>
   <span class="rule"></span>
-  <p>Madison, CT, class of 2027, applying to study civil engineering.</p>
+  <p>Madison, CT, class of 2027. Headed to Northeastern University for civil engineering.</p>
   <svg viewBox="0 0 700 630">
     <g stroke="#1D5A9E" stroke-width="1.6" fill="none">
       ${Array.from({ length: 9 }, (_, i) => `<path d="M498 ${120 + i * 14}L${520 + (i + 1) * 20} 520"/>`).join("")}
