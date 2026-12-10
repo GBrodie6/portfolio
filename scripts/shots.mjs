@@ -24,9 +24,13 @@ const sites = [
     ],
   },
   { name: "paige", url: "https://paigegrendi-babysitting.vercel.app" },
-  { name: "wikidash", url: "https://wikidash3.higgsfield.app" },
+  { name: "wikidash", url: "https://wikidash5.higgsfield.app" },
   { name: "selldeck", url: "https://selldeck.vercel.app" },
-  { name: "uphill", url: "https://gbrodie6.github.io/uphill-golf/" },
+  { name: "uphill", url: "https://uphill-golf.higgsfield.app" },
+  { name: "brinefall", url: "https://brinefall.higgsfield.app" },
+  { name: "clubtunr", url: "https://clubtunr.higgsfield.app" },
+  { name: "physics", url: "https://physics-playground.higgsfield.app" },
+  { name: "pinnacle", url: "https://pinnacle-matches.higgsfield.app" },
 ];
 const only = process.argv.slice(2);
 

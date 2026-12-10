@@ -20,7 +20,7 @@ Sources:
 | Madison, CT | Content brief | sourced |
 | Class of 2027 | Content brief | sourced |
 | Applying to study civil engineering | Content brief, Brief | sourced |
-| Entrepreneurship minor planned | Content brief | sourced |
+| Applying to study civil engineering, paired with business where the school offers it; wants to go into construction management (replaces "entrepreneurship minor", Dec 2026) | Griffin | sourced |
 | Wants to combine engineering and entrepreneurship, with a focus on leadership and hands-on project management | Content brief | sourced |
 | Senior year: AP Calculus BC, AP Physics C (Mechanics and E&M) | Content brief | sourced |
 | National Honor Society member | Content brief | sourced |
@@ -82,9 +82,15 @@ motor counts for the lift or claw, no broken parts, no results beyond
 | Triple G Landscaping: first paying client, built and deployed it, keeps revising it with the owner, triple-g-landscaping.com | Content brief; domain from the site's canonical URL | sourced |
 | Triple G stack: Next.js, TypeScript, Tailwind, Vercel | Content brief | sourced |
 | Paige's babysitting site: for a classmate's babysitting business, 3D hero elements and a GSAP animation layer, paigegrendi-babysitting.vercel.app | Content brief | sourced |
-| Shoreline Golf: site for the golf shop in Westbrook where you work as assistant manager and head fitter, shoreline-golf.com | Content brief | sourced |
-| Uphill Golf: a vertical physics golf game, 8 holes (pars 3 to 10), playable at gbrodie6.github.io/uphill-golf | Repo `GBrodie6/uphill-golf` README and `index.html`; Live | sourced |
-| WikiDash: multiplayer Wikipedia race game; host sets start and target and can turn off the back button, Ctrl+F, and leaving the tab; wikidash3.higgsfield.app | Content brief | sourced |
+| Shoreline Golf: site for the golf shop in Westbrook where you work as manager and lead fitter (the title on your Common App, replaces "assistant manager and head fitter"), shoreline-golf.com | Griffin | sourced |
+| Uphill Golf: a vertical physics golf game, 20 holes (pars 3 to 11), a daily hole and leaderboards, now at uphill-golf.higgsfield.app (replaces the 8 hole version at gbrodie6.github.io/uphill-golf) | Live, Dec 9 2026 (hole table on the start screen) | sourced |
+| WikiDash: multiplayer Wikipedia race game at wikidash5.higgsfield.app (replaces wikidash3) | Repo `GBrodie6/wikidash` README; Live, Dec 9 2026 | sourced |
+| WikiDash: party rooms up to 24 players, four modes (race, fewest clicks, teams, elimination), server-side click verification, host rules (back button, find in page, leaving the tab), daily challenge with leaderboard, replay of each round; JavaScript, TypeScript, Cloudflare Workers | Repo `GBrodie6/wikidash` README; Live | sourced |
+| Brinefall: daily dive game, seven prompts, rare answers sink you deeper; daily dive, practice, host a party with a code; name only, no sign-in; built 2026; brinefall.higgsfield.app | Live, Dec 9 2026; Griffin | sourced |
+| ClubTunr: hosel setting tool; drag where the ball starts and ends; Cobra, Titleist, TaylorMade, Callaway, Ping, PXG, Mizuno; right and left hands; settings from each brand's published loft and lie charts; advises checking on a launch monitor; built 2026; clubtunr.higgsfield.app | Live, Dec 9 2026; Griffin | sourced |
+| Physics Playground: shared 3D world with twelve labs for AP Physics C Mechanics, AP Physics C E&M and AP Calculus BC; labs include Projectile, Orbit, Collision, Rotation, Oscillation; each lab shows how many people are inside; built 2026; physics-playground.higgsfield.app | Live, Dec 9 2026; Repo `GBrodie6/physics-playground` README | sourced |
+| Pinnacle Match Board: pick a Connecticut Pinnacle tournament, enter a team number, see matches and community-reported scores; dates from RECFevents.org; five letter event codes, schedule added once from photos or pasted text; built because no easy way existed to see match schedules; built 2026; pinnacle-matches.higgsfield.app | Live, Dec 9 2026; Griffin | sourced |
+| Shoreline Golf: you build and maintain shoreline-golf.com, including staff tools and Square and eBay sync | Griffin | sourced |
 
 ## Leadership and extracurriculars
 
@@ -96,7 +102,7 @@ motor counts for the lift or claw, no broken parts, no results beyond
 | MYFS Peer Advocate (Madison Youth & Family Services), at Daniel Hand High School | Content brief | sourced |
 | Worked with Make-A-Wish to bring golf opportunities to kids | Content brief | sourced |
 | Kleins Golf Range: managed it from 9th to 11th grade | Content brief | sourced |
-| Shoreline Golf: assistant manager and head fitter | Content brief | sourced |
+| Shoreline Golf: manager and lead fitter, since April 2026 | Griffin | sourced |
 | Fencing: foil for Daniel Hand in 9th and 10th grade, winning varsity record | Griffin | sourced |
 | Fencing: mentored younger fencers (corrected from "helped" by Griffin) | Griffin | sourced |
 
